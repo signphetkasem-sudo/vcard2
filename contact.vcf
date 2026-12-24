@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:นามสกุล;ชื่อ;;;
+FN:ชื่อ นามสกุล
+ORG:บริษัท
+TITLE:ตำแหน่ง
+TEL;TYPE=CELL,VOICE:+66851003160
+EMAIL;TYPE=INTERNET,WORK:E-mail
+URL:WEBSITE
+ADR;TYPE=WORK:;;ตึกบางแคคอนโดทาวน์ ถ. เพชรเกษม แขวงบางแคเหนือ บางแค กรุงเทพมหานคร 10160;;;;
+NOTE:LINE ID: LINE ID | ที่อยู่: ตึกบางแคคอนโดทาวน์ ถ. เพชรเกษม แขวงบางแคเหนือ บางแค กรุงเทพมหานคร 10160 | Google Maps: https://maps.app.goo.gl/9bYuQLDfdYRgr16T8
+END:VCARD
